@@ -4,6 +4,29 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.221
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.221) · 2026-12-27
+
+### ✨ 新功能
+
+- 优化 Telegram 通知设置，只需填写机器人 API Token、聊天 ID 并勾选通知类型。
+- 补齐欧美演员头像和简介时，ThePornDB 优先按演员 UUID 匹配，减少因改名、别名或重名导致的漏配和错配。
+- NFO 设置新增「写入演员 TMDB ID」。开启后，能在演员映射表中唯一匹配的演员会写入对应 ID。
+- 自动化支持自由组合触发条件、筛选条件和执行动作。
+- 下载设置添加海报和封面（含缩略图）的低分辨率开关。
+- 用户菜单新增春樱、夏晴、秋枫、冬雪四季主图，支持随季节自动切换。
+- 更新页新增「自动升级」开关。每 6 小时检查一次，发现新版本后会等任务空闲再升级。
+
+### 🐛 修复
+
+- 修复 Emby 把第 10 段起的分片识别成多部电影的问题。前 9 段留在影片目录，后续分片放入 `extras`，可在附加内容中单独播放。
+
+### 👑 PRO 版本
+
+- PRO 版新增番号刮削 API，其他应用可直接获取影片资料和图片，支持翻译和高清海报。
+- PRO 版可为不同应用创建多把 API Key，分别选择可用接口。
+
 ## 2026.220
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.220) · 2026-12-26
