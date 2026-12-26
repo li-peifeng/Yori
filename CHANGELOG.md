@@ -6,7 +6,7 @@
 
 ## 2026.218
 
-[Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.218) · 2026-12-26
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.218) · 2026-12-26 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.218) · 2026-12-26
 
 ### ✨ 新功能
 
