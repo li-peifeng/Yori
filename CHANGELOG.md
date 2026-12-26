@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.219
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.219) · 2026-12-26
+
+### 🐛 修复
+
+- 修复从「媒体管理」刮削或重新刮削影片时，刮削记录漏记同目录外挂字幕的问题。
+
 ## 2026.218
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.218) · 2026-12-26 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2026.218) · 2026-12-26
