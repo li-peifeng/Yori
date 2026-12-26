@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.220
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.220) · 2026-12-26
+
+### 🐛 修复
+
+- 修复启用自定义演员映射仓库后，修改提示词无法直接保存的问题。保存时会自动验证仓库，出错时会提示原因并定位到仓库地址框。
+
 ## 2026.219
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.219) · 2026-12-26
