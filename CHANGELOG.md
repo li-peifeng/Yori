@@ -4,6 +4,25 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.225
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.225) · 2026-12-28
+
+### ✨ 新功能
+
+- 刮削时会把确认的 ThePornDB 演员 UUID 写入 NFO。开启演员头像下载后，影片缺图或图片失效时会按 UUID 补查。
+- 头像或简介的优先级中已选 ThePornDB 时，有演员 UUID 就优先使用它，缺少的内容继续从其他来源补齐。
+- 可在编辑元数据或裁剪封面时修正「马赛克」。保存后会按设置同步更新 NFO 和刮削记录，自动移动或重命名受影响的视频、字幕和图片。
+
+### 🐛 修复
+
+- 修复 FreeJavBT 部分影片刮削时漏掉封面的问题。
+- 修复裁剪封面时部分 Javbus、MissAV 和 Madouqu 原图加载失败的问题。
+
+### ⚡ 性能
+
+- 预告片支持多路同时下载，加快大文件和分段视频的下载速度。不支持分段的来源仍可正常下载。
+
 ## 2026.223
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.223) · 2026-12-28
