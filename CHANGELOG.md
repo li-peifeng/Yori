@@ -4,6 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.223
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.223) · 2026-12-28
+
+### ✨ 新功能
+
+- 可在编辑元数据或裁剪封面时修正「马赛克」。保存后会按设置同步更新 NFO 和刮削记录，自动移动或重命名受影响的视频、字幕和图片。裁剪时选择「无」保留原属性。
+
+### 🐛 修复
+
+- 裁剪封面时，如果「马赛克」类型没变，就只更新图片，不再重新整理影片或改写 NFO。
+
 ## 2026.222
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.222) · 2026-12-28
