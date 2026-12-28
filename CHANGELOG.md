@@ -4,6 +4,12 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.222
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.222) · 2026-12-28
+
+变更已在上一版本列出。
+
 ## 2026.221
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.221) · 2026-12-27
