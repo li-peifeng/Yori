@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.228
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.228) · 2026-12-30
+
+### 🐛 修复
+
+- 修复 STRM 洗版更改文件名后，勾选清理的旧版海报、缩略图和背景图仍留在媒体库的问题。
+
 ## 2026.227
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.227) · 2026-12-29
