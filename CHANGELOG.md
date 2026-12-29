@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.227
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.227) · 2026-12-29
+
+### 🐛 修复
+
+- 修复手动检查更新后，自动检查倒计时未重置为 6 小时的问题。
+
 ## 2026.226
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.226) · 2026-12-29
