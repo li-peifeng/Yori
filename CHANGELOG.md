@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.226
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.226) · 2026-12-29
+
+### 🐛 修复
+
+- 修复开启「刮削失败时清理空目录」后仍会留下空文件夹的问题。元数据跟随视频或单独保存时都生效。
+- 修复问答机器人偶尔用外语回复、漏答或漏掉部分设置的问题。答疑超时或回答未完成时，会用中文说明。
+
 ## 2026.225
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.225) · 2026-12-28
