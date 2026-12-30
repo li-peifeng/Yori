@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.230
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.230) · 2026-12-30
+
+### ✨ 新功能
+
+- LTX 画质探测可区分 v1 和 v2。媒体管理支持按版本和画质一起筛选，任务详情也会显示版本。
+
 ## 2026.229
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.229) · 2026-12-30
