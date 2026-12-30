@@ -4,6 +4,16 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.229
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.229) · 2026-12-30
+
+### 🐛 修复
+
+- 修复媒体管理漏掉软链接预告片、无法播放的问题。已有影片刷新媒体库即可补录，无需复制预告片。
+- 修复重建 Docker 容器后，仅设备号变化就把原媒体目录误判为离线的问题。
+- 修复从演员详情返回「演员管理」时列表跳回顶部的问题，卡片和列表视图都会回到原来的位置。
+
 ## 2026.228
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.228) · 2026-12-30
