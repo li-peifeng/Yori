@@ -4,6 +4,19 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.231
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.231) · 2026-12-31
+
+### ✨ 新功能
+
+- 自动化和历史字幕补齐会按刮削任务设置补加图片水印。开启外挂字幕命名后，视频、目录和关联文件也会按模板改名。
+
+### 🐛 修复
+
+- 修复「自动化」漏识别部分旧版 Telegram 接收端的问题。保存通知设置后，接收端列表会自动刷新。
+- 修复 JavLibrary 搜出多部影片时，部分带前导零的番号抓不到影片资料和评分的问题。使用自定义站点地址时也能正确打开详情页。
+
 ## 2026.230
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.230) · 2026-12-30
