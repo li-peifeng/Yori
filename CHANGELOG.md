@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2026.232
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.232) · 2026-12-31
+
+### 🐛 修复
+
+- 修复 JavDB 网页模式下，XV-762 等影片因网站显示“暂无封面”而刮削失败的问题。网站要求登录时，任务日志会提示更新 Cookie。
+
 ## 2026.231
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.231) · 2026-12-31
