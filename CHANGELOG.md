@@ -4,6 +4,14 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2027.003
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.003) · 2027-01-01
+
+### 🐛 修复
+
+- 修复洗版替换同名原视频时，因逐个访问网盘上其他影片的预告片，导致整个任务超时的问题。
+
 ## 2027.002
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.002) · 2027-01-01
