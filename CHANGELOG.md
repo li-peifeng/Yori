@@ -4,6 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2027.002
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.002) · 2027-01-01
+
+### ✨ 新功能
+
+- 可同时连接 Emby 和 Jellyfin，分别刷新媒体库。演员管理和洗版可选择服务器，还能在服务器之间同步演员头像和简介。
+
+### 🐛 修复
+
+- 精简各页面和弹窗的操作提示，减少手机上的文字换行。
+
 ## 2027.001
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.001) · 2027-01-01 ｜ [Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2027.001) · 2027-01-01
