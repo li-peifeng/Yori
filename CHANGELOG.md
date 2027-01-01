@@ -4,6 +4,26 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2027.001
+
+[Docker 镜像](https://hub.docker.com/r/leolitaly/yori/tags?name=2027.001) · 2027-01-01
+
+### ✨ 新功能
+
+- 使用手册新增「自动化」指南，说明怎样预览规则、重试失败任务，以及补齐字幕后哪些文件会改名。
+
+### 🐛 修复
+
+- 修复开启「重新翻译」后，媒体管理一键刮削或重新刮削时误报找不到刮削记录或只更新译文的问题。
+- 修复自动化补齐或在媒体详情页下载高清海报、封面时，未按设置添加水印的问题。
+- 降低 Emby 集中入库时演员自动补齐引发网页服务异常的风险。网页服务意外退出时，Docker 会先单独重启它，避免中断正在刮削的任务。
+- 修复洗版替换同路径原视频时，因逐条检查历史预告片等附件而卡满 60 秒失败的问题。
+
+### 👑 PRO 版本
+
+当前 HUB Docker 最新 Latest 版本 2027.001
+Docker 镜像版本 2027.001 以下需要更新镜像！
+
 ## 2026.232
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2026.232) · 2026-12-31
