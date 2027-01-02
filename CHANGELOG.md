@@ -4,6 +4,18 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2027.005
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.005) · 2027-01-02
+
+### ✨ 新功能
+
+- 激活 PRO 时若提示已绑定其他设备，可查看剩余换绑次数、泄露风险和免扣次数的恢复方法，也可确认换绑到本机。
+
+### 🐛 修复
+
+- 修复网盘移动视频后短暂查不到文件，导致洗版误报「新视频未落盘」、反复重试仍失败的问题。已移动的视频核对通过后可继续整理。
+
 ## 2027.003
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.003) · 2027-01-01
