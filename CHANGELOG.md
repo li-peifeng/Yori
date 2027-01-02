@@ -4,6 +4,15 @@
 
 [应用发布页](https://github.com/li-peifeng/Yori/releases) · [Docker Hub](https://hub.docker.com/r/leolitaly/yori/tags) · [部署说明](README.md#部署)
 
+## 2027.006
+
+[应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.006) · 2027-01-02
+
+### 🐛 修复
+
+- 素人等分类选「不裁剪」后，独立海报和高清海报都会保留完整画面，即使选了 Emby 比例也不会裁剪。
+- 修复通过反向代理访问 HTTPS 首页时，跳转到登录页可能变成 HTTP、导致页面打不开的问题。
+
 ## 2027.005
 
 [应用更新](https://github.com/li-peifeng/Yori/releases/tag/v2027.005) · 2027-01-02
